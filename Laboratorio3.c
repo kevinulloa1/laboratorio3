@@ -1,5 +1,5 @@
 // Repositorio Github: git@github.com:Fermin555/Laboratorio-3.git, git@github.com:kevinulloa1/laboratorio3.git
-// Autores: Fermin Delgado, Kevin Ulloa
+// Autores: Fermin Delgado, Kevin Ulloa añañsd
 
 #include <stdio.h>
 #include <stdlib.h>
