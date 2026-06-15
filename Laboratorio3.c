@@ -1,4 +1,4 @@
-// Repositorio Github: git@github.com:Fermin555/Laboratorio-3.git
+// Repositorio Github: git@github.com:Fermin555/Laboratorio-3.git, git@github.com:kevinulloa1/laboratorio3.git
 // Autores: Fermin Delgado, Kevin Ulloa
 
 #include <stdio.h>
